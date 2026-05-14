@@ -148,7 +148,7 @@ STATICFILES_DIRS = [
 STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
 
 MEDIA_URL = '/media/'
-# Project-uploaded assets are stored under static/projects in this repo.
+# Project-uploaded assets are stored under static/projects locally, /var/data/media on Render
 MEDIA_ROOT = Path(os.getenv('MEDIA_ROOT', str(BASE_DIR / 'static')))
 
 LOGIN_REDIRECT_URL = 'home'
